@@ -13,102 +13,118 @@
 
 ---
 
-# 🎯 Sobre Mim
 
-Sou estudante de **Ciência da Computação (5º semestre)** no Centro Universitário **IESB** e desenvolvedor focado em **Python, backend e automação de sistemas**.
+# Sobre mim
 
-Tenho forte interesse em **engenharia de sistemas, inteligência artificial aplicada e automação de processos**, especialmente no desenvolvimento de ferramentas que integram coleta de dados, processamento e geração de insights.
+Desenvolvedor Python com experiência em desenvolvimento backend,
+automação de processos, integração de sistemas e pipelines de dados.
 
-Atualmente trabalho com **extração de dados, automação web, APIs e pipelines de informação**, além de estudar aplicações de **LLMs e sistemas agênticos**.
+Graduando em Ciência da Computação pelo IESB (7º semestre), com
+experiência profissional no desenvolvimento de soluções voltadas
+à coleta, processamento e integração de dados em ambientes institucionais.
 
-Busco oportunidades para evoluir como **AI / Backend Engineer**, construindo soluções robustas e escaláveis.
+Minha atuação envolve desenvolvimento de APIs REST, modernização de
+sistemas legados, automação web, bancos de dados relacionais e
+arquiteturas modulares.
 
----
-
-# 🧠 Áreas de Interesse
-
-- Inteligência Artificial aplicada
-- Sistemas multi-agentes
-- Automação e scraping de dados
-- Backend e APIs
-- Engenharia de sistemas
-- Pipelines de dados
+Também atuo em pesquisa científica envolvendo inteligência artificial
+aplicada, Large Language Models (LLMs), modelos locais e integração
+de sistemas inteligentes.
 
 ---
 
-# 🛠️ Habilidades Técnicas
+# Áreas de atuação
 
-### Linguagens
-
-- Python (Principal)
-- SQL
-- JavaScript (básico)
-- HTML / CSS
-
-### Frameworks e Bibliotecas
-
-- Flask
-- FastAPI
-- SQLAlchemy
-- Pandas
-- Selenium
-
-### Bancos de Dados
-
-- PostgreSQL
-- SQLite
-- MySQL
-
-### Ferramentas
-
-- Git
-- Docker
-- VS Code
-- APIs REST
-- Automação de coleta de dados
-
-### Experiência com IA
-
-- Uso de LLMs generativos
-- Experimentação com **LLMs locais**
-- Ollama
-- Exploração de **sistemas multi-agentes**
-- Automação com IA
+- Backend Development & REST APIs
+- Process Automation & RPA
+- Data Pipelines & Data Integration
+- Web Scraping & Data Processing
+- Applied Artificial Intelligence
+- Software Engineering
 
 ---
 
-# 🚀 Projetos em Destaque
+# Competências técnicas
+
+| Categoria | Tecnologias |
+|---|---|
+| Linguagens | Python, SQL, JavaScript, C |
+| Backend | FastAPI, Flask, SQLAlchemy, Alembic, Jinja2 |
+| Bancos de dados | PostgreSQL, SQLite, MySQL |
+| Automação | Selenium, Playwright, Pandas |
+| Inteligência artificial | LLMs, Ollama, RAG, Qdrant, Deep Learning |
+| Infraestrutura e ferramentas | Docker, Docker Compose, Git, GitHub |
+| Testes e qualidade | Pytest, Unittest, Ruff |
+| Desenvolvimento complementar | HTML, CSS, React Native, Expo |
+
+---
+
+# Projetos em destaque
 
 | Projeto | Descrição | Tecnologias |
-|------|------|------|
-| **MonEdu - Plataforma Educacional Gamificada** | Sistema web educacional com sistema de login, gamificação e simulador de investimentos | Flask, Python, PostgreSQL |
-| **Geek Bank - Sistema Bancário em Python** | Simulação de sistema bancário focada em Programação Orientada a Objetos | Python |
-| **Data Collection Pipelines** | Scripts de automação e coleta de dados em portais públicos | Python, Selenium, Pandas |
+|---|---|---|
+| [Robô Pedagógico e Simulador de Metas](https://github.com/FilipeCampos25/Projeto-RoboPedagogico-e-SimuladorMetas) | Pesquisa aplicada em IA, chatbot processual, agentes inteligentes e integração de dados judiciais. | Python, FastAPI, Ollama, Qdrant |
+| [Government Data Automation](https://github.com/FilipeCampos25/Projeto_Selenium_Python) | Modernização de sistema legado VBA para uma arquitetura modular de coleta e processamento de dados governamentais. | Python, Selenium, PostgreSQL, Docker |
+| [MonedoApp](https://github.com/FilipeCampos25/MonedoApp) | Aplicação mobile com backend REST, autenticação, persistência e testes automatizados. | FastAPI, React Native, SQLAlchemy, Alembic |
+| [OpenProject API Collector](https://github.com/FilipeCampos25/python_openproject_api) | Pipeline de integração, normalização e exportação de dados do OpenProject para análise. | Python, REST API, Streamlit |
+| [Casa das Cantoneiras](https://github.com/FilipeCampos25/SiteClienteLucas) | Catálogo comercial administrável com persistência de dados e configurações de produção. | FastAPI, Jinja2, SQLAlchemy, Alembic |
+| [Smart Grids](https://github.com/FilipeCampos25/Projeto_Smart_Grids) | Modelagem e análise de redes reais de distribuição de energia utilizando algoritmos de grafos. | C, Python, Dijkstra, Prim, Kruskal |
 
 ---
 
-# 💼 Experiência Profissional
+# Experiência profissional
 
-### Desenvolvedor Freelancer  
-**2025**
+## Censipam — Ministério da Defesa
 
-- Desenvolvimento de sistemas web sob demanda
-- Implementação de soluções backend com Python
-- Integração com bancos de dados e APIs
-- Levantamento de requisitos e manutenção de sistemas
+**Desenvolvimento Backend e Automação de Dados (Estágio)**
+
+- Desenvolvimento de soluções Python para automação de processos
+  e integração de dados.
+- Desenvolvimento de pipelines de coleta, processamento e
+  normalização de informações.
+- Integração com sistemas institucionais, incluindo SEI Defesa,
+  Compras.gov.br, PNCP e OpenProject.
+- Modernização de soluções legadas e desenvolvimento de
+  arquiteturas modulares.
+- Desenvolvimento de APIs e integração com bancos de dados
+  relacionais.
+- Utilização de Docker e ferramentas de automação web.
+
+## Desenvolvedor Freelancer
+
+**2025 – 2026**
+
+- Desenvolvimento de sistemas web sob demanda.
+- Implementação de aplicações backend e APIs REST.
+- Integração com bancos de dados relacionais.
+- Levantamento de requisitos e manutenção de aplicações.
 
 ---
 
-### Desenvolvedor Full Stack  
-**Sensipam – Ministério da Defesa**  
-2025 – Atual
+# Pesquisa científica e reconhecimento
 
-- Desenvolvimento de **pipelines de extração de dados públicos**
-- Automação de coleta de dados em portais governamentais (PGC, PNCP, Compras.gov.br)
-- Arquitetura de banco de dados e integração backend
-- Desenvolvimento de **APIs e sistemas containerizados com Docker**
+## Iniciação Científica
+
+Pesquisa aplicada ao desenvolvimento de soluções de inteligência
+artificial para o Poder Judiciário, envolvendo modelos de linguagem
+locais, sistemas agênticos e integração de dados processuais.
+
+Coautor de trabalho científico reconhecido com menção honrosa no
+32º Congresso de Iniciação Científica da UnB e no 23º Congresso
+de Iniciação Científica do Distrito Federal.
+
+## Formação complementar
+
+- NVIDIA — Certificação em Deep Learning.
+- Ciência da Computação — IESB, graduação em andamento.
 
 ---
+
+# Contato
+
+- [LinkedIn](https://www.linkedin.com/in/filipe-de-campos/)
+- [E-mail](mailto:lipecduarte255@gmail.com)
+
 
 # 📊 Atividade no GitHub
 
